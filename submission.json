@@ -1,0 +1,36 @@
+{
+  "testCredentials": {
+    "superAdmin": {
+      "email": "superadmin@system.com",
+      "password": "admin123",
+      "role": "super_admin",
+      "tenantId": null
+    },
+    "tenants": [
+      {
+        "name": "Demo Company",
+        "subdomain": "demo",
+        "status": "active",
+        "subscriptionPlan": "free",
+        "admin": {
+          "email": "admin@demo.com",
+          "password": "admin123",
+          "role": "tenant_admin"
+        },
+        "users": [
+          {
+            "email": "user@demo.com",
+            "password": "admin123",
+            "role": "user"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Demo Project",
+            "description": "Seed project for automated evaluation"
+          }
+        ]
+      }
+    ]
+  }
+}
